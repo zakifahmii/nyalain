@@ -1,0 +1,51 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+.login-card {
+    padding: 10px;
+    background-color: #fff;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.regis-card {
+    padding: 10px;
+    background-color: #fff;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+.btn-login {
+    background-color: #ff3131;
+    color: #ffffff;
+    border: none;
+    width: 350px;
+    height: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-regis {
+    background-color: #ff3131;
+    color: #ffffff;
+    border: none;
+    width: 550px;
+    height: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    color: #ffffff;
+    background-color: #d30000;
+}
+
+.text-link {
+    color: #ff3131;
+    text-decoration: none;
+}
